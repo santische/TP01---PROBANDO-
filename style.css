@@ -8,9 +8,9 @@ body {
 	font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
 	color: #ecebff;
 	background:
-		radial-gradient(circle at 10% 15%, #2c205e 0, transparent 32%),
+		radial-gradient(circle at 10% 15%, #846ae0 0, transparent 32%),
 		radial-gradient(circle at 85% 20%, #1e2f66 0, transparent 28%),
-		linear-gradient(140deg, #090b1d 0%, #111733 40%, #0b1024 100%);
+		linear-gradient(140deg, #2f3249 0%, #111733 40%, #6cd608 100%);
 	background-size: 150% 150%, 150% 150%, 180% 180%;
 	animation: auroraFlow 22s ease-in-out infinite;
 	display: grid;
@@ -92,7 +92,7 @@ h1 {
 		linear-gradient(140deg, rgba(24, 31, 71, 0.62) 0%, rgba(11, 15, 35, 0.65) 100%) padding-box,
 		linear-gradient(
 			115deg,
-			rgba(126, 145, 255, 0.9) 0%,
+			rgba(10, 93, 126, 0.9) 0%,
 			rgba(136, 170, 255, 0.9) 16%,
 			rgba(122, 214, 255, 0.9) 34%,
 			rgba(139, 227, 255, 0.9) 50%,
